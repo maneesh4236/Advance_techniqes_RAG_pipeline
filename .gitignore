@@ -1,0 +1,12 @@
+# Credentials
+.env
+
+# Databases
+chroma_db/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.DS_Store
